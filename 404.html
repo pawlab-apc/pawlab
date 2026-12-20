@@ -1,0 +1,751 @@
+
+<!DOCTYPE html>
+<html lang="zh-Hant">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport"
+    content="width=device-width, initial-scale=1">
+
+  <meta name="robots"
+    content="noindex, follow">
+
+  <meta name="theme-color"
+    content="#254B38">
+
+  <meta name="description"
+    content="PAW LAB 動物研究所｜找不到頁面">
+
+  <title>找不到頁面｜PAW LAB 動物研究所</title>
+
+  <link rel="icon"
+    type="image/svg+xml"
+    href="/pawlab/favicon.svg">
+
+  <link rel="preconnect"
+    href="https://fonts.googleapis.com">
+
+  <link rel="preconnect"
+    href="https://fonts.gstatic.com"
+    crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <style>
+
+    /* =====================================
+       PAW LAB 自訂錯誤頁面
+       Version 1.1.0
+       ===================================== */
+
+    :root {
+
+      --primary: #254B38;
+      --primary-dark: #19382A;
+      --secondary: #71967A;
+      --background: #F5F7F4;
+      --accent: #D4AE70;
+      --white: #FFFFFF;
+      --text: #26392E;
+      --muted: #68766D;
+      --border: #E0E7DF;
+
+    }
+
+
+    /* =====================================
+       基本設定
+       ===================================== */
+
+    * {
+
+      box-sizing: border-box;
+
+    }
+
+    body {
+
+      margin: 0;
+
+      min-height: 100vh;
+
+      min-height: 100dvh;
+
+      display: flex;
+
+      flex-direction: column;
+
+      font-family:
+        "Noto Sans TC",
+        Arial,
+        sans-serif;
+
+      background:
+
+        radial-gradient(
+          circle at 15% 15%,
+          #E5EDE3,
+          transparent 40%
+        ),
+
+        radial-gradient(
+          circle at 85% 85%,
+          #EDE7D9,
+          transparent 40%
+        ),
+
+        var(--background);
+
+      color: var(--text);
+
+      line-height: 1.8;
+
+    }
+
+    a {
+
+      color: inherit;
+
+      text-decoration: none;
+
+    }
+
+    a:focus-visible {
+
+      outline: 3px solid #B88942;
+
+      outline-offset: 5px;
+
+    }
+
+
+    /* =====================================
+       頁首品牌
+       ===================================== */
+
+    .header {
+
+      padding: 25px 20px;
+
+    }
+
+    .brand {
+
+      width: fit-content;
+
+      max-width: 100%;
+
+      display: flex;
+
+      align-items: center;
+
+      justify-content: center;
+
+      gap: 12px;
+
+      margin-inline: auto;
+
+    }
+
+    .brand-icon {
+
+      width: 45px;
+
+      height: 45px;
+
+      flex-shrink: 0;
+
+    }
+
+    .brand-text {
+
+      display: flex;
+
+      flex-direction: column;
+
+      line-height: 1.4;
+
+    }
+
+    .brand-text strong {
+
+      color: var(--primary);
+
+      font-size: 22px;
+
+      font-weight: 800;
+
+      letter-spacing: 1.5px;
+
+    }
+
+    .brand-text small {
+
+      color: var(--muted);
+
+      font-size: 12px;
+
+    }
+
+
+    /* =====================================
+       主要內容
+       ===================================== */
+
+    .main {
+
+      flex: 1;
+
+      display: grid;
+
+      place-items: center;
+
+      padding: 25px 20px 45px;
+
+    }
+
+    .error-card {
+
+      width: min(100%, 560px);
+
+      padding: 40px;
+
+      border: 1px solid var(--border);
+
+      border-radius: 30px;
+
+      background: var(--white);
+
+      box-shadow:
+        0 15px 50px
+        rgba(37, 75, 56, .08);
+
+      text-align: center;
+
+    }
+
+
+    /* =====================================
+       404 主視覺
+       ===================================== */
+
+    .error-art {
+
+      position: relative;
+
+      display: grid;
+
+      place-items: center;
+
+      min-height: 155px;
+
+      margin-bottom: 15px;
+
+    }
+
+    .error-code {
+
+      color: #DDE7DB;
+
+      font-size:
+        clamp(95px, 25vw, 155px);
+
+      font-weight: 800;
+
+      line-height: 1;
+
+      letter-spacing: -5px;
+
+      user-select: none;
+
+    }
+
+    .error-paw {
+
+      position: absolute;
+
+      width: 85px;
+
+      height: 85px;
+
+      animation:
+        float 3.5s ease-in-out infinite;
+
+      filter:
+        drop-shadow(
+          0 8px 12px
+          rgba(37, 75, 56, .15)
+        );
+
+    }
+
+    @keyframes float {
+
+      0%, 100% {
+
+        transform:
+          translateY(0)
+          rotate(-5deg);
+
+      }
+
+      50% {
+
+        transform:
+          translateY(-8px)
+          rotate(5deg);
+
+      }
+
+    }
+
+
+    /* =====================================
+       錯誤訊息
+       ===================================== */
+
+    .eyebrow {
+
+      margin: 0 0 10px;
+
+      color: #52765B;
+
+      font-size: 11px;
+
+      font-weight: 800;
+
+      letter-spacing: 2px;
+
+    }
+
+    h1 {
+
+      margin: 0 0 20px;
+
+      color: var(--primary);
+
+      font-size:
+        clamp(26px, 5vw, 36px);
+
+      font-weight: 800;
+
+      line-height: 1.5;
+
+    }
+
+    .description {
+
+      margin: 0 0 12px;
+
+      color: var(--muted);
+
+      font-size: 15px;
+
+      line-height: 1.9;
+
+    }
+
+
+    /* =====================================
+       返回首頁按鈕
+       ===================================== */
+
+    .home-button {
+
+      display: flex;
+
+      align-items: center;
+
+      justify-content: center;
+
+      gap: 10px;
+
+      width: 100%;
+
+      min-height: 52px;
+
+      margin-top: 28px;
+
+      padding: 14px 24px;
+
+      border-radius: 14px;
+
+      background: var(--primary);
+
+      color: var(--white);
+
+      font-size: 15px;
+
+      font-weight: 700;
+
+      transition:
+
+        background .2s,
+
+        transform .2s;
+
+    }
+
+    .home-button:hover {
+
+      background: var(--primary-dark);
+
+      transform: translateY(-2px);
+
+    }
+
+    .home-button svg {
+
+      width: 20px;
+
+      height: 20px;
+
+      flex-shrink: 0;
+
+    }
+
+
+    /* =====================================
+       品牌標語
+       ===================================== */
+
+    .slogan {
+
+      margin-top: 25px;
+
+      padding: 16px;
+
+      border-radius: 12px;
+
+      background: var(--background);
+
+      color: var(--primary);
+
+      font-size: 13px;
+
+      font-weight: 600;
+
+    }
+
+
+    /* =====================================
+       頁尾
+       ===================================== */
+
+    .footer {
+
+      padding: 15px 20px 30px;
+
+      text-align: center;
+
+    }
+
+    .footer p {
+
+      margin: 5px 0;
+
+      color: var(--muted);
+
+      font-size: 12px;
+
+    }
+
+    .footer .footer-en {
+
+      font-size: 10px;
+
+      letter-spacing: 1px;
+
+    }
+
+
+    /* =====================================
+       手機版自適應設計
+       ===================================== */
+
+    @media (max-width: 480px) {
+
+      .header {
+
+        padding: 20px 15px;
+
+      }
+
+      .main {
+
+        padding: 15px 15px 30px;
+
+      }
+
+      .error-card {
+
+        padding: 28px 20px;
+
+        border-radius: 22px;
+
+      }
+
+      .error-art {
+
+        min-height: 125px;
+
+      }
+
+      .error-paw {
+
+        width: 65px;
+
+        height: 65px;
+
+      }
+
+      .description {
+
+        font-size: 14px;
+
+      }
+
+    }
+
+
+    /* =====================================
+       無障礙：減少動畫
+       ===================================== */
+
+    @media (prefers-reduced-motion: reduce) {
+
+      * {
+
+        animation: none !important;
+
+        transition: none !important;
+
+      }
+
+    }
+
+  </style>
+
+</head>
+
+
+<body>
+
+  <!-- ===================================
+       頁首品牌
+       =================================== -->
+
+  <header class="header">
+
+    <a class="brand"
+      href="/pawlab/"
+      aria-label="返回 PAW LAB 首頁">
+
+      <img
+        class="brand-icon"
+        src="/pawlab/favicon.svg"
+        alt=""
+        width="45"
+        height="45">
+
+      <div class="brand-text">
+
+        <strong>PAW LAB</strong>
+
+        <small>動物研究所</small>
+
+      </div>
+
+    </a>
+
+  </header>
+
+
+  <!-- ===================================
+       錯誤頁面主要內容
+       =================================== -->
+
+  <main class="main">
+
+    <section
+      class="error-card"
+      aria-labelledby="errorTitle">
+
+
+      <!-- 404 品牌主視覺 -->
+
+      <div
+        class="error-art"
+        aria-hidden="true">
+
+        <div class="error-code">
+
+          404
+
+        </div>
+
+        <svg
+          class="error-paw"
+          xmlns="http://www.w3.org/2000/svg"
+          viewBox="0 0 100 100">
+
+          <rect
+            width="100"
+            height="100"
+            rx="23"
+            fill="#254B38"/>
+
+          <g fill="#D4AE70">
+
+            <ellipse
+              cx="25"
+              cy="39"
+              rx="8"
+              ry="12"
+              transform="rotate(-25 25 39)"/>
+
+            <ellipse
+              cx="42"
+              cy="25"
+              rx="8"
+              ry="12"
+              transform="rotate(-10 42 25)"/>
+
+            <ellipse
+              cx="60"
+              cy="25"
+              rx="8"
+              ry="12"
+              transform="rotate(10 60 25)"/>
+
+            <ellipse
+              cx="77"
+              cy="39"
+              rx="8"
+              ry="12"
+              transform="rotate(25 77 39)"/>
+
+            <path d="
+              M25 70
+              C25 57 41 44 50 44
+              C59 44 75 57 75 70
+              C75 89 60 80 50 80
+              C40 80 25 89 25 70
+              Z
+            "/>
+
+          </g>
+
+        </svg>
+
+      </div>
+
+
+      <!-- 錯誤訊息 -->
+
+      <p class="eyebrow">
+
+        OOPS! PAGE NOT FOUND
+
+      </p>
+
+      <h1 id="errorTitle">
+
+        糟糕！爪印迷路了。
+
+      </h1>
+
+      <p class="description">
+
+        你正在尋找的頁面可能已經搬家，
+        或是暫時不存在。
+
+      </p>
+
+      <p class="description">
+
+        別擔心，讓我們回到探索的起點吧！
+
+      </p>
+
+
+      <!-- 返回首頁 -->
+
+      <a
+        class="home-button"
+        href="/pawlab/">
+
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true">
+
+          <path
+            d="M3 10L12 3L21 10"/>
+
+          <path
+            d="M5 9V21H19V9"/>
+
+          <path
+            d="M9 21V14H15V21"/>
+
+        </svg>
+
+        返回 PAW LAB 首頁
+
+      </a>
+
+
+      <!-- 品牌標語 -->
+
+      <div class="slogan">
+
+        每一個爪印，都是改變的開始。
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <!-- ===================================
+       頁尾資訊
+       =================================== -->
+
+  <footer class="footer">
+
+    <p>
+
+      國立暨南國際大學動物保護社
+
+    </p>
+
+    <p class="footer-en">
+
+      PAW LAB · ANIMAL WELFARE EDUCATION
+
+    </p>
+
+    <p>
+
+      Version 1.1.0
+
+    </p>
+
+  </footer>
+
+</body>
+
+</html>
+
+<!-- PAW LAB 404 PAGE END -->
