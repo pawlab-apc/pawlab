@@ -1,108 +1,11 @@
 
-<?xml version="1.0" encoding="UTF-8"?>
-
-<!--
-  ==========================================
-  PAW LAB 動物研究所
-  favicon.svg
-  網站品牌識別圖示
-  Version 1.1.0
-
-  國立暨南國際大學動物保護社
-
-  Primary Color: #254B38
-  Accent Color:  #D4AE70
-  ==========================================
--->
-
-<svg
-  xmlns="http://www.w3.org/2000/svg"
-  width="100"
-  height="100"
-  viewBox="0 0 100 100"
-  role="img"
-  aria-labelledby="title description"
->
-
-  <title id="title">
-    PAW LAB 動物研究所
-  </title>
-
-  <desc id="description">
-    森林綠圓角背景搭配暖金色動物爪印，
-    象徵生命教育、動物保護及友善關懷。
-  </desc>
-
-  <!-- 品牌背景 -->
-
-  <rect
-    x="0"
-    y="0"
-    width="100"
-    height="100"
-    rx="23"
-    fill="#254B38"
-  />
-
-  <!-- 動物爪印 -->
-
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100">
+  <rect width="100" height="100" rx="23" fill="#254B38"/>
   <g fill="#D4AE70">
-
-    <!-- 左側腳趾 -->
-
-    <ellipse
-      cx="25"
-      cy="39"
-      rx="8"
-      ry="12"
-      transform="rotate(-25 25 39)"
-    />
-
-    <!-- 左上腳趾 -->
-
-    <ellipse
-      cx="42"
-      cy="25"
-      rx="8"
-      ry="12"
-      transform="rotate(-10 42 25)"
-    />
-
-    <!-- 右上腳趾 -->
-
-    <ellipse
-      cx="60"
-      cy="25"
-      rx="8"
-      ry="12"
-      transform="rotate(10 60 25)"
-    />
-
-    <!-- 右側腳趾 -->
-
-    <ellipse
-      cx="77"
-      cy="39"
-      rx="8"
-      ry="12"
-      transform="rotate(25 77 39)"
-    />
-
-    <!-- 中央肉球 -->
-
-    <path
-      d="
-        M25 70
-        C25 57 41 44 50 44
-        C59 44 75 57 75 70
-        C75 89 60 80 50 80
-        C40 80 25 89 25 70
-        Z
-      "
-    />
-
+    <ellipse cx="25" cy="39" rx="8" ry="12" transform="rotate(-25 25 39)"/>
+    <ellipse cx="42" cy="25" rx="8" ry="12" transform="rotate(-10 42 25)"/>
+    <ellipse cx="60" cy="25" rx="8" ry="12" transform="rotate(10 60 25)"/>
+    <ellipse cx="77" cy="39" rx="8" ry="12" transform="rotate(25 77 39)"/>
+    <path d="M25 70 C25 57 41 44 50 44 C59 44 75 57 75 70 C75 89 60 80 50 80 C40 80 25 89 25 70Z"/>
   </g>
-
 </svg>
-
-<!-- PAW LAB FAVICON END -->
